@@ -1,7 +1,6 @@
 \# Azure Medallion Architecture – Olist E-Commerce Data
 
 
-
 \## Overview
 
 This project implements an end-to-end \*\*Azure Data Engineering pipeline\*\* using the
@@ -150,17 +149,19 @@ olist-medallion-azure/
 
 \## Current Status
 
-✅ Bronze ingestion executed and validated  
+Bronze ingestion executed and validated  
+ADF pipeline tested successfully  
+Bronze data verified in ADLS  
+Silver transformation logic written (pending execution)  
+Gold aggregation logic prepared  
 
-✅ ADF pipeline tested successfully  
+### Azure Data Factory – Bronze Ingestion Success
 
-✅ Bronze data verified in ADLS  
+![ADF Pipeline Success](screenshots/adf_pipeline_success.png)
 
-⏳ Silver transformation logic written (pending execution)  
+### Bronze Layer – Data Landed in ADLS Gen2
 
-⏳ Gold aggregation logic prepared  
-
-
+![Bronze Orders CSV](screenshots/bronze_orders_csv.png)
 
 ---
 
