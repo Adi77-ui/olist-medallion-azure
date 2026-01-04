@@ -1,0 +1,15 @@
+{
+  "storage_account": "stmedalliondlake",
+
+  "bronze": {
+    "orders": "abfss://bronze@stmedalliondlake.dfs.core.windows.net/olist/orders/"
+  },
+
+  "silver": {
+    "orders": "abfss://silver@stmedalliondlake.dfs.core.windows.net/olist/orders/"
+  },
+
+  "gold": {
+    "fact_orders": "abfss://gold@stmedalliondlake.dfs.core.windows.net/reporting/fact_orders/"
+  }
+}

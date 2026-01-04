@@ -1,0 +1,31 @@
+{
+  "name": "pl_bronze_olist_orders",
+  "properties": {
+    "activities": [
+      {
+        "name": "Copy_Olist_Orders_To_Bronze",
+        "type": "Copy",
+        "typeProperties": {
+          "source": {
+            "type": "DelimitedTextSource"
+          },
+          "sink": {
+            "type": "DelimitedTextSink"
+          }
+        },
+        "inputs": [
+          {
+            "referenceName": "ds_bronze_olist_orders",
+            "type": "DatasetReference"
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ds_bronze_olist_orders",
+            "type": "DatasetReference"
+          }
+        ]
+      }
+    ]
+  }
+}

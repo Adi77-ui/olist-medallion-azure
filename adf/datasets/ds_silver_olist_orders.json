@@ -1,0 +1,17 @@
+{
+  "name": "ds_silver_olist_orders",
+  "properties": {
+    "linkedServiceName": {
+      "referenceName": "ls_adls_medallion",
+      "type": "LinkedServiceReference"
+    },
+    "type": "Binary",
+    "typeProperties": {
+      "location": {
+        "type": "AzureBlobFSLocation",
+        "fileSystem": "silver",
+        "folderPath": "olist/orders"
+      }
+    }
+  }
+}

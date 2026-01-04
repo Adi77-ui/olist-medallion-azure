@@ -1,0 +1,9 @@
+{
+  "name": "ls_adls_medallion",
+  "properties": {
+    "type": "AzureBlobFS",
+    "typeProperties": {
+      "url": "https://stmedalliondlake.dfs.core.windows.net"
+    }
+  }
+}
